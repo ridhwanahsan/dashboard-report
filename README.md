@@ -22,7 +22,8 @@ It is designed with performance and compliance in mind, ensuring it looks great 
 
 ## Screenshots
 
-> *Screenshots would go here showing the widget and settings page.*
+> <img width="1758" height="744" alt="image" src="https://github.com/user-attachments/assets/00c369be-5051-4fc2-b36c-b7f9baed1653" />
+
 
 ## Requirements
 
